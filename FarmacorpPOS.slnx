@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/FarmacorpPOS.Application/FarmacorpPOS.Application.csproj" />
+    <Project Path="src/FarmacorpPOS.Console/FarmacorpPOS.Console.csproj" />
+    <Project Path="src/FarmacorpPOS.Domain/FarmacorpPOS.Domain.csproj" />
+    <Project Path="src/FarmacorpPOS.Infrastructure/FarmacorpPOS.Infrastructure.csproj" />
+    <Project Path="src/FarmacorpPOS.Persistence/FarmacorpPOS.Persistence.csproj" />
+  </Folder>
+</Solution>

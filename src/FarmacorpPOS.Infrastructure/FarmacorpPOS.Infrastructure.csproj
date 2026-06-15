@@ -1,0 +1,15 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <ProjectReference Include="..\FarmacorpPOS.Application\FarmacorpPOS.Application.csproj" />
+    <ProjectReference Include="..\FarmacorpPOS.Domain\FarmacorpPOS.Domain.csproj" />
+    <ProjectReference Include="..\FarmacorpPOS.Persistence\FarmacorpPOS.Persistence.csproj" />
+  </ItemGroup>
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+</Project>
